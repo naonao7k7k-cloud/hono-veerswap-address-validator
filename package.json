@@ -1,0 +1,27 @@
+{
+  "name": "hono-veerswap-address-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency Hono middleware for validating multi-chain crypto addresses and memo/tag requirements.",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/guides/wrong-network",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naonao7k7k-cloud/hono-veerswap-address-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/naonao7k7k-cloud/hono-veerswap-address-validator/issues"
+  },
+  "keywords": [
+    "hono",
+    "hono-middleware",
+    "crypto",
+    "address-validator",
+    "web3",
+    "memo"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "peerDependencies": {
+    "hono": ">=4.0.0"
+  }
+}
